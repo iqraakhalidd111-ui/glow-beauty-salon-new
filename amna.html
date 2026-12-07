@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Beauty Salon - Gujrat</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background:#fff5f8; color:#333; }
+header { background:#ff4d8d; color:white; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; }
+header h2 { font-size:22px; }
+nav a { color:white; text-decoration:none; margin:0 10px; font-weight:bold; }
+.hero { position:relative; text-align:center; color:white; }
+.hero img { width:100%; height:420px; object-fit:cover; }
+.hero-text { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:rgba(0,0,0,0.45); padding:25px; border-radius:15px; width:90%; max-width:600px; }
+.hero-text h1 { font-size:32px; margin-bottom:10px; }
+.hero-text p { font-size:16px; margin-bottom:15px; }
+.btn { background:#ff4d8d; color:white; padding:12px 25px; border:none; border-radius:25px; font-size:16px; cursor:pointer; text-decoration:none; display:inline-block; }
+.section { padding:40px 20px; text-align:center; }
+.section h2 { color:#ff4d8d; margin-bottom:20px; font-size:26px; }
+.cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.card { background:white; width:300px; border-radius:15px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1); padding-bottom:15px; }
+.card img { width:100%; height:200px; object-fit:cover; }
+.card h3 { margin:10px 0 5px; color:#ff4d8d; }
+.card p { padding:0 10px; font-size:14px; }
+table { margin:0 auto; background:white; border-collapse:collapse; width:90%; max-width:500px; }
+table td, table th { border:1px solid #ddd; padding:12px; text-align:left; }
+table th { background:#ff4d8d; color:white; }
+.gallery { display:flex; flex-wrap:wrap; justify-content:center; gap:15px; }
+.gallery img { width:300px; height:200px; object-fit:cover; border-radius:12px; }
+form { background:white; max-width:400px; margin:0 auto; padding:20px; border-radius:15px; text-align:left; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+form label { display:block; margin-top:10px; font-weight:bold; font-size:14px; }
+form input, form select { width:100%; padding:10px; margin-top:5px; border:1px solid #ccc; border-radius:8px; }
+form button { margin-top:15px; width:100%; }
+footer { background:#333; color:white; text-align:center; padding:15px; margin-top:20px; font-size:14px; }
+</style>
+</head>
+<body>
+
+<header>
+<h2>Glow Beauty Salon</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#price">Price</a>
+<a href="#gallery">Gallery</a>
+<a href="#booking">Booking</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1200" alt="Makeup">
+<div class="hero-text">
+<h1>Gujrat ka Apna Salon</h1>
+<p>Ye salon maine apne ghar se shuru kiya hai. Mujhe bachpan se makeup aur mehndi ka boht shauq tha.</p>
+<p><b>80+ Happy Clients - Gujrat ki Larkiyan</b></p>
+<a href="#booking" class="btn">Book Now</a>
+</div>
+</div>
+
+<div class="section" id="services">
+<h2>Our Services</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600" alt="Mehndi">
+<h3>Mehndi Design</h3>
+<p>Pyari aur bareek mehndi, dulhan aur party ke liye.</p>
+<p><b>Rs. 500 se shuru</b></p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600" alt="Makeup">
+<h3>Makeup</h3>
+<p>Halka aur pyara makeup, jo bilkul natural lage.</p>
+<p><b>Rs. 2000 se shuru</b></p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600" alt="Hair Style">
+<h3>Hair Style</h3>
+<p>Party aur shaadi ke liye naye naye hair style.</p>
+<p><b>Rs. 1000 se shuru</b></p>
+</div>
+</div>
+</div>
+
+<div class="section" id="price">
+<h2>Price List</h2>
+<table>
+<tr><th>Service</th><th>Price</th></tr>
+<tr><td>Mehndi - Simple</td><td>Rs. 500</td></tr>
+<tr><td>Mehndi - Dulhan</td><td>Rs. 2500</td></tr>
+<tr><td>Party Makeup</td><td>Rs. 2000</td></tr>
+<tr><td>Dulhan Makeup</td><td>Rs. 8000</td></tr>
+<tr><td>Hair Cutting</td><td>Rs. 500</td></tr>
+<tr><td>Hair Style</td><td>Rs. 1000</td></tr>
+</table>
+</div>
+
+<div class="section" id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600" alt="Mehndi">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600" alt="Makeup">
+<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600" alt="Hair">
+</div>
+</div>
+
+<div class="section" id="booking">
+<h2>Book Your Appointment</h2>
+<form>
+<label>Apna Naam</label>
+<input type="text" placeholder="Apna naam likhein" required>
+<label>Phone Number</label>
+<input type="text" placeholder="03xx-xxxxxxx" required>
+<label>Service Chunein</label>
+<select>
+<option>Mehndi</option>
+<option>Makeup</option>
+<option>Hair Style</option>
+</select>
+<label>Date</label>
+<input type="date" required>
+<button class="btn" type="submit">Confirm Booking</button>
+</form>
+<p style="margin-top:15px;">Sadar Bazaar, Gujrat ke paas | WhatsApp: 0300-1234567</p>
+</div>
+
+<footer>
+© 2026 Glow Beauty Salon - Gujrat
+</footer>
+
+</body>
+</html>
